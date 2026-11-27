@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101822">
+  <meta name="description" content="A quick game of Connect Four against a thinking opponent. Free, no sign-up, just play.">
+  <title>Connect Four · Your move</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main class="game">
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Connect Four home"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span> CONNECT FOUR</a>
+      <span class="edition">A GAME BY YAIR</span>
+    </header>
+    <section class="intro" aria-labelledby="status">
+      <div class="eyebrow">A LITTLE STRATEGY. A FRIENDLY RIVAL.</div>
+      <h1 id="status" aria-live="polite" aria-atomic="true">Your move.</h1>
+      <p id="hint">Pick a column. Connect four before the AI does.</p>
+    </section>
+    <section class="play-area" aria-label="Connect Four game">
+      <div class="players"><span><i class="chip red" aria-hidden="true"></i>You <span class="player-note">go first</span></span><span>Computer<i class="chip blue" aria-hidden="true"></i></span></div>
+      <div id="board" class="board" role="group" aria-label="Game board. Select a column to drop a red disc." aria-describedby="instructions"></div>
+      <p id="instructions" class="instructions">Four in a row, in any direction. <span>Tap a column or press 1–7.</span></p>
+      <div class="toolbar"><span id="last-move" class="last-move">You’re red. Make the first move.</span><button id="restart" class="restart" type="button">New game <span aria-hidden="true">↻</span></button></div>
+      <div class="scoreboard" aria-label="Scores this visit"><div><strong id="you-score">0</strong><span>YOU</span></div><div><strong id="draw-score">0</strong><span>DRAWS</span></div><div><strong id="ai-score">0</strong><span>COMPUTER</span></div></div>
+    </section>
+    <footer>No account. No download. Just one more game.</footer>
+    <noscript>This game needs JavaScript enabled in your browser.</noscript>
+  </main>
+</body>
+</html>
